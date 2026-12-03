@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 3D | 우주 과학 탐험실</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Three.js 를 인터넷(CDN)에서 불러와요 -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🚀 우주 과학 탐험실</div>
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="solar-system.html">태양계</a></li>
+        <li><a href="solar-3d.html" class="active">태양계 3D</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== 3D 우주 공간 ===== -->
+  <section class="space-stage" id="space-stage">
+    <!-- 불러오는 중 안내 -->
+    <div class="space-loading" id="space-loading">
+      <p id="space-loading-text">🚀 우주 공간을 불러오는 중이에요...</p>
+    </div>
+
+    <!-- 조작 안내 -->
+    <p class="space-hint">🖱️ 드래그: 회전 · 휠: 확대/축소 · 행성 클릭: 자세히 보기</p>
+
+    <!-- 행성 정보 패널 -->
+    <div class="space-panel" id="space-panel" hidden>
+      <button class="modal-close" id="space-panel-close" aria-label="닫기">✕</button>
+      <span class="tag" id="sp-tag"></span>
+      <h3 id="sp-name"></h3>
+      <p id="sp-desc"></p>
+      <ul class="facts" id="sp-facts"></ul>
+    </div>
+
+    <!-- 아래 조작 막대 -->
+    <div class="space-toolbar">
+      <div class="planet-chips" id="planet-chips"></div>
+      <div class="space-controls">
+        <button type="button" class="slide-btn ghost small" id="btn-pause">⏸ 멈춤</button>
+        <label class="space-speed">
+          속도
+          <input type="range" id="speed" min="0" max="6" step="1" value="2">
+          <span id="speed-text">1초 = 10일</span>
+        </label>
+        <span class="space-days" id="space-days">경과: 0일</span>
+        <label class="space-toggle"><input type="checkbox" id="tg-orbits" checked> 궤도</label>
+        <label class="space-toggle"><input type="checkbox" id="tg-labels" checked> 이름표</label>
+        <button type="button" class="slide-btn small" id="btn-overview">🔭 전체 보기</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    행성의 크기와 거리는 한눈에 보기 쉽게 줄였어요 (실제 비율과 달라요). · © 2026 우주 과학 탐험실
+  </footer>
+
+  <script src="js/solar-3d-check.js"></script>
+  <script type="module" src="js/solar-3d.js"></script>
+</body>
+</html>

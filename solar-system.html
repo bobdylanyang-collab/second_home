@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 | 우주 과학 탐험실</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🚀 우주 과학 탐험실</div>
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="#terrestrial" class="planet-tab active" data-target="terrestrial">지구형 행성</a></li>
+        <li><a href="#jovian" class="planet-tab" data-target="jovian">목성형 행성</a></li>
+        <li><a href="#quiz-modal" data-modal="quiz-modal">태양계 퀴즈</a></li>
+        <li><a href="solar-3d.html">태양계 3D</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <h1>우리의 이웃, <span>태양계</span></h1>
+      <p>태양과 여덟 개의 행성이 함께 사는 우리 동네를 둘러봐요.</p>
+    </section>
+  </header>
+
+  <div class="layout no-sidebar">
+    <main>
+      <a href="index.html" class="back-link">← 홈으로 돌아가기</a>
+
+      <section>
+        <h2>태양계의 중심</h2>
+        <div class="sun-box">
+          <div class="icon">☀️</div>
+          <div>
+            <h3>태양</h3>
+            <p>스스로 빛을 내는 별이에요. 태양계 전체 질량의 약 99.8%를 차지하고, 표면 온도는 약 5,500℃나 돼요.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="terrestrial" class="planet-group">
+        <h2>지구형 행성</h2>
+        <p class="section-desc">단단한 암석으로 이루어진, 태양 가까이에 있는 작은 행성들이에요.</p>
+        <div class="cards grid-2">
+          <div class="card clickable" data-modal="quiz-modal" data-sfx="space" role="button" tabindex="0">
+            <div class="icon">🪨</div>
+            <span class="tag">1번째 행성</span>
+            <h3>수성</h3>
+            <p>태양에서 가장 가깝고, 태양계에서 가장 작은 행성이에요.</p>
+            <ul class="facts">
+              <li>공전 주기: 약 88일</li>
+              <li>위성: 없음</li>
+            </ul>
+            <span class="more">클릭하면 태양계 퀴즈가 열려요 →</span>
+          </div>
+          <div class="card clickable" data-modal="venus-modal" role="button" tabindex="0">
+            <div class="icon">🌕</div>
+            <span class="tag">2번째 행성</span>
+            <h3>금성</h3>
+            <p>두꺼운 이산화탄소 대기 때문에 태양계에서 가장 뜨거운 행성이에요.</p>
+            <ul class="facts">
+              <li>표면 온도: 약 460℃</li>
+              <li>다른 행성과 반대 방향으로 자전</li>
+            </ul>
+            <span class="more">클릭하면 금성 퀴즈가 열려요 →</span>
+          </div>
+          <div class="card">
+            <div class="icon">🌏</div>
+            <span class="tag">3번째 행성</span>
+            <h3>지구</h3>
+            <p>액체 상태의 물과 생명체가 있는, 우리가 사는 행성이에요.</p>
+            <ul class="facts">
+              <li>공전 주기: 약 365일</li>
+              <li>위성: 1개 (달)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">🔴</div>
+            <span class="tag">4번째 행성</span>
+            <h3>화성</h3>
+            <p>흙 속의 산화철(녹) 때문에 붉게 보여 '붉은 행성'이라 불려요.</p>
+            <ul class="facts">
+              <li>태양계에서 가장 높은 산, 올림푸스 산</li>
+              <li>위성: 2개 (포보스, 데이모스)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="jovian" class="planet-group" hidden>
+        <h2>목성형 행성</h2>
+        <p class="section-desc">가스와 얼음으로 이루어진, 태양에서 먼 곳에 있는 큰 행성들이에요.</p>
+        <div class="cards grid-2">
+          <div class="card">
+            <div class="icon">🟠</div>
+            <span class="tag">5번째 행성</span>
+            <h3>목성</h3>
+            <p>태양계에서 가장 큰 행성으로, 지구가 1,300개 넘게 들어갈 만큼 커요.</p>
+            <ul class="facts">
+              <li>거대한 폭풍 '대적점'</li>
+              <li>위성이 아주 많아요</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">🪐</div>
+            <span class="tag">6번째 행성</span>
+            <h3>토성</h3>
+            <p>얼음과 암석 조각으로 된 아름다운 고리를 가진 행성이에요.</p>
+            <ul class="facts">
+              <li>밀도가 물보다 낮아요</li>
+              <li>가장 큰 위성: 타이탄</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">🔵</div>
+            <span class="tag">7번째 행성</span>
+            <h3>천왕성</h3>
+            <p>자전축이 약 98° 기울어져 옆으로 누운 채 돌아요.</p>
+            <ul class="facts">
+              <li>청록색으로 보여요</li>
+              <li>공전 주기: 약 84년</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">💙</div>
+            <span class="tag">8번째 행성</span>
+            <h3>해왕성</h3>
+            <p>태양에서 가장 먼 행성으로, 태양계에서 가장 강한 바람이 불어요.</p>
+            <ul class="facts">
+              <li>공전 주기: 약 165년</li>
+              <li>짙은 파란색 행성</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ===== 가운데 팝업: 태양계 퀴즈 (data/quiz.csv 의 'solar' 문제) ===== -->
+  <dialog id="quiz-modal" class="modal">
+    <div class="modal-head">
+      <h2>🪐 태양계 퀴즈</h2>
+      <button class="modal-close" aria-label="닫기">✕</button>
+    </div>
+    <div class="quiz-slider" data-quiz-mode="slide" data-quiz="solar"></div>
+  </dialog>
+
+  <!-- ===== 가운데 팝업: 금성 퀴즈 (data/quiz.csv 의 'venus' 문제) ===== -->
+  <dialog id="venus-modal" class="modal">
+    <div class="modal-head">
+      <h2>🌕 금성 퀴즈</h2>
+      <button class="modal-close" aria-label="닫기">✕</button>
+    </div>
+    <div class="quiz-slider" data-quiz-mode="slide" data-quiz="venus"></div>
+  </dialog>
+
+  <footer>
+    © 2026 우주 과학 탐험실
+  </footer>
+
+  <script src="js/quiz.js"></script>
+  <script src="js/solar-system.js"></script>
+  <script src="js/sfx.js"></script>
+</body>
+</html>

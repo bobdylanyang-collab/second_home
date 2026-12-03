@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>우주 과학 탐험실</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🚀 우주 과학 탐험실</div>
+      <ul>
+        <li><a href="#topics">탐험 주제</a></li>
+        <li><a href="solar-system.html">태양계</a></li>
+        <li><a href="solar-3d.html">태양계 3D</a></li>
+        <li><a href="#about">소개</a></li>
+        <li><a href="#quiz">우주 퀴즈</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <h1>끝없는 <span>우주</span>로 떠나는 과학 여행</h1>
+      <p>태양계부터 머나먼 은하까지, 우주의 비밀을 함께 탐험해요.</p>
+    </section>
+  </header>
+
+  <div class="layout">
+    <main>
+      <section id="topics">
+        <h2>탐험 주제</h2>
+        <div class="cards">
+          <a href="solar-system.html" class="card card-link">
+            <div class="icon">☀️</div>
+            <h3>태양계</h3>
+            <p>태양과 여덟 개의 행성, 위성과 소행성이 어떻게 움직이는지 알아봐요.</p>
+            <span class="more">자세히 보기 →</span>
+          </a>
+          <div class="card">
+            <div class="icon">✨</div>
+            <h3>별과 은하</h3>
+            <p>별이 태어나고 죽는 과정과 우리 은하의 모습을 살펴봐요.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🕳️</div>
+            <h3>블랙홀</h3>
+            <p>빛조차 빠져나올 수 없는 신비한 천체, 블랙홀의 정체를 파헤쳐요.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🛰️</div>
+            <h3>우주 탐사</h3>
+            <p>로켓, 인공위성, 탐사선으로 인류가 우주에 도전해 온 이야기예요.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <h2>소개</h2>
+        <p>우주 과학 탐험실은 누구나 우주를 쉽고 재미있게 배울 수 있도록 만든 홈페이지입니다. 오른쪽의 우주 퀴즈를 풀면서 실력도 확인해 보세요!</p>
+      </section>
+    </main>
+
+    <aside id="quiz">
+      <h2>🪐 우주 퀴즈</h2>
+      <!-- 문제는 data/quiz.csv 의 'home' 문제를 불러와요 -->
+      <div class="quiz-list" data-quiz="home"></div>
+    </aside>
+  </div>
+
+  <footer>
+    © 2026 우주 과학 탐험실
+  </footer>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>
